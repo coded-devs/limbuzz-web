@@ -1,9 +1,10 @@
+import { canonical } from "@/config/site";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { DocumentPage } from "@/components/document-page";
+import { DocumentPage } from "@/components/layout/document-page";
 export const metadata: Metadata = {
   title: "Support",
-  alternates: { canonical: "/support" },
+  alternates: canonical("/support"),
 };
 export default function Support() {
   return (

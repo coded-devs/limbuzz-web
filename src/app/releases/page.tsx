@@ -1,10 +1,11 @@
+import { canonical } from "@/config/site";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { DocumentPage } from "@/components/document-page";
+import { DocumentPage } from "@/components/layout/document-page";
 import { release, isPublicRelease } from "@/config/release";
 export const metadata: Metadata = {
   title: "Release notes",
-  alternates: { canonical: "/releases" },
+  alternates: canonical("/releases"),
 };
 export default function Releases() {
   const available = isPublicRelease(release);

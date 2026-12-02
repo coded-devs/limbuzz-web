@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { release, isPublicRelease } from "@/config/release";
-import { Icon } from "./icon";
+import { Icon } from "@/components/ui/icon";
 export function ReleaseAction() {
   return isPublicRelease(release) ? (
     <a className="button" href={release.publicUrl!}>

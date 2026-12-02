@@ -9,6 +9,7 @@ coverage/
 *.tsbuildinfo
 next-env.d.ts
 server.*.log
+artifacts/local-review/
 
 # Android release and signing material must never enter the website repository.
 *.apk

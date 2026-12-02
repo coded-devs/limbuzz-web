@@ -1,9 +1,10 @@
+import { canonical } from "@/config/site";
 import type { Metadata } from "next";
-import { DocumentPage } from "@/components/document-page";
+import { DocumentPage } from "@/components/layout/document-page";
 export const metadata: Metadata = {
   title: "Terms draft",
   robots: { index: false, follow: true },
-  alternates: { canonical: "/terms" },
+  alternates: canonical("/terms"),
 };
 export default function Terms() {
   return (

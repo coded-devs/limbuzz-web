@@ -1,16 +1,19 @@
 import type { Metadata } from "next";
-import { Hero, HowItWorks, Trust, FAQ } from "@/components/landing";
-import { MotionEnhancements } from "@/components/motion-enhancements";
-import { InsideLimbuzz } from "@/components/inside-limbuzz";
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+import { canonical } from "@/config/site";
+import { Hero } from "@/components/landing/hero";
+import { HowItWorks } from "@/components/landing/how-it-works";
+import { Trust } from "@/components/landing/trust";
+import { Community } from "@/components/landing/community";
+import { FAQ } from "@/components/landing/faq";
+
+export const metadata: Metadata = { alternates: canonical("/") };
 export default function Home() {
   return (
     <>
-      <MotionEnhancements />
       <Hero />
       <HowItWorks />
-      <InsideLimbuzz />
       <Trust />
+      <Community />
       <FAQ />
     </>
   );

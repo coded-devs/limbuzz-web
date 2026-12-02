@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
-import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
+import { Header } from "@/components/layout/header";
+import { Footer } from "@/components/layout/footer";
 import { siteUrl, description } from "@/config/site";
 import "./globals.css";
 const inter = Inter({
@@ -15,7 +15,7 @@ const space = Space_Grotesk({
   display: "swap",
 });
 export const metadata: Metadata = {
-  metadataBase: siteUrl ?? new URL("http://localhost:3000"),
+  metadataBase: siteUrl ?? undefined,
   title: {
     default: "LIMBUZZ — Getting help shouldn’t be complicated",
     template: "%s | LIMBUZZ",
@@ -30,20 +30,22 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_NG",
     siteName: "LIMBUZZ",
-    images: [
-      {
-        url: "/opengraph-image.png",
-        width: 1200,
-        height: 630,
-        alt: "LIMBUZZ. Critical information. People you trust.",
-      },
-    ],
+    images: siteUrl
+      ? [
+          {
+            url: new URL("/opengraph-image.png", siteUrl).href,
+            width: 1200,
+            height: 630,
+            alt: "LIMBUZZ. Critical information. People you trust.",
+          },
+        ]
+      : [],
   },
   twitter: {
     card: "summary_large_image",
     title: "LIMBUZZ",
     description,
-    images: ["/opengraph-image.png"],
+    images: siteUrl ? [new URL("/opengraph-image.png", siteUrl).href] : [],
   },
   icons: { icon: "/brand/favicon.png", apple: "/brand/icon.png" },
 };
@@ -51,7 +53,11 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${space.variable}`}>
+    <html
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={`${inter.variable} ${space.variable}`}
+    >
       <body>
         <a href="#main" className="skip-link">
           Skip to content

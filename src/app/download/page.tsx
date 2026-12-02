@@ -1,12 +1,13 @@
+import { canonical } from "@/config/site";
 import type { Metadata } from "next";
-import { InstallGuide } from "@/components/landing";
-import { ReleasePanel } from "@/components/release-panel";
-import { InternalApkPanel } from "@/components/internal-apk-panel";
+import { InstallGuide } from "@/components/download/install-guide";
+import { ReleasePanel } from "@/components/download/release-panel";
+import { InternalApkPanel } from "@/components/download/internal-apk-panel";
 export const metadata: Metadata = {
   title: "Android download",
   description:
     "Public Android release status, verified APK details, and installation guidance for LIMBUZZ.",
-  alternates: { canonical: "/download" },
+  alternates: canonical("/download"),
 };
 export default function Download() {
   return (

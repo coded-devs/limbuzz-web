@@ -1,7 +1,7 @@
 export const faqs = [
   [
-    "What happens after a session?",
-    "Review past sessions on your phone or recover an open session after restarting. Ending a session attempts an all-clear to contacts already alerted.",
+    "Do my contacts need the app?",
+    "No. LIMBUZZ uses ordinary text messages and phone calls. Your contacts don’t need the app. Talk with them beforehand about what an alert from you means and how they might respond.",
   ],
   [
     "Do I need an internet connection?",
@@ -13,7 +13,7 @@ export const faqs = [
   ],
   [
     "What if my location is unavailable?",
-    "The initial emergency SMS goes ahead without waiting for GPS. With permission and a usable current fix, LIMBUZZ attempts a separate location message. Positioning and delivery are not guaranteed.",
+    "The first text goes ahead without waiting for GPS. With permission and a usable current location, a separate location message can follow.",
   ],
   [
     "Why does LIMBUZZ ask for microphone access?",

@@ -1,10 +1,12 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 const links = [
   ["How it works", "/#how-it-works"],
-  ["Privacy and limits", "/#privacy"],
+  ["Our approach", "/#privacy"],
+  ["Community", "/#community"],
   ["FAQ", "/#faq"],
 ] as const;
 export function Header() {
@@ -12,7 +14,7 @@ export function Header() {
   const trigger = useRef<HTMLButtonElement>(null);
   const header = useRef<HTMLElement>(null);
   useEffect(() => {
-    const desktop = window.matchMedia("(min-width: 761px)");
+    const desktop = window.matchMedia("(min-width: 901px)");
     const closeOnDesktop = () => {
       if (desktop.matches) setOpen(false);
     };
@@ -63,8 +65,9 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <Link href="/download" className="text-link header-cta">
+        <Link href="/download" className="header-cta">
           Android release
+          <ArrowUpRight size={16} aria-hidden="true" />
         </Link>
         <button
           className="menu-toggle"

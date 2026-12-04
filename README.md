@@ -33,7 +33,9 @@ Leave `.env.example` unchanged and optionally copy it to ignored `.env.local`. B
 | Variable        | Behavior                                                                                                                                                                       |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `SITE_URL`      | Owner-approved HTTPS origin, with no path, credentials, query or fragment. Unset: no canonical/social-image origin, robots disallow crawling, empty sitemap, noindex metadata. |
-| `COMMUNITY_URL` | Confirmed HTTPS community invitation. Unset: the hero leads to the community section, which explains the pending invitation beside a disabled join control.                    |
+| `COMMUNITY_URL` | Confirmed HTTPS community invitation. Unset: the community section keeps its join control disabled.                                                                            |
+
+The owner-approved tester Google Form lives in src/content/testing.ts, separate from the community invitation and APK distribution. The portrait invitation uses public/videos/ and src/content/media.ts. ASSETS.md records provenance and the landscape film’s redactions and demonstration qualifications.
 
 No domain is confirmed. Changing configuration does not authorize deployment. Public release configuration remains disabled; see SYSTEM.md before any distribution work.
 
@@ -44,11 +46,11 @@ src/
   app/                 routes, root layout, metadata and CSS entry point
   components/
     layout/            header, footer and supporting-page shell
-    landing/           story sections, signal graphic, simulated SOS and one genuine-media slot
+    landing/           story sections, signal graphic, simulated SOS and two supplied films
     download/          installation, public release and local test-build panels
     ui/                shared icon control
   config/              site origin, public release gate, internal APK boundary
-  content/             FAQs, emergency sequence and genuine-media replacement configuration
+  content/             FAQs, emergency sequence and film configuration and tester registration
   styles/              base tokens, layout, landing and download styles
 public/                official brand identity and existing social image
 references/            original brand PDF and archived concept artwork
@@ -67,4 +69,4 @@ pnpm test
 pnpm build
 ```
 
-`pnpm format` formats project sources and documentation. Type checking includes Next.js generated route types; after a clean install, run `pnpm exec next typegen` first if they have not been generated. The homepage includes an explicitly simulated three-second hold; it never sends messages, calls, records or requests permissions. COMMUNITY_URL remains blank at the owner’s request. ASSETS.md documents the single missing genuine walkthrough bundle. SYSTEM.md describes browser checks and release protections. Keep changes local; Git/publication rules are in AGENTS.md.
+`pnpm format` formats project sources and documentation. Type checking includes Next.js generated route types; after a clean install, run `pnpm exec next typegen` first if they have not been generated. The homepage includes an explicitly simulated three-second hold; it never sends messages, calls, records or requests permissions. COMMUNITY_URL remains blank at the owner’s request. ASSETS.md records the supplied films and requirements for any future app captures. SYSTEM.md describes browser checks and release protections. Keep changes local; Git/publication rules are in AGENTS.md.

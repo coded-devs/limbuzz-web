@@ -215,8 +215,8 @@ export function SOSWalkthrough() {
                       </span>
                       <div>
                         <span>First</span>
-                        <h4>Text your contacts</h4>
-                        <p>SMS to the people you choose</p>
+                        <h4>Alerts your contacts</h4>
+                        <p>A text letting them know you need help.</p>
                       </div>
                     </div>
                     <div className="dispatch-connector" aria-hidden="true">
@@ -228,17 +228,17 @@ export function SOSWalkthrough() {
                       </span>
                       <div>
                         <span>Then</span>
-                        <h4>Call one person</h4>
-                        <p>To your primary contact</p>
+                        <h4>Calls your main contact</h4>
+                        <p>Your chosen primary emergency contact.</p>
                       </div>
                     </div>
                     <div className="demo-location">
                       <MapPin size={19} aria-hidden="true" />
                       <p>
-                        <strong>Location, when available.</strong>
-                        Collected in parallel. With permission and a usable fix,
-                        a separate text can follow. The first alert does not
-                        wait.
+                        <strong>Your location can follow.</strong>
+                        If you allow location access and your phone can find
+                        your position, LIMBUZZ can send it in another text. The
+                        first alert doesn’t wait.
                       </p>
                     </div>
                   </div>

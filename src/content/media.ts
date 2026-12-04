@@ -1,12 +1,15 @@
-export const walkthroughMedia: {
-  video: string | null;
-  poster: string | null;
-  captions: string | null;
-  transcript: string | null;
-} = {
-  // Insert owner-approved, privacy-reviewed footage and its accessible alternatives together.
-  video: null,
-  poster: null,
-  captions: null,
-  transcript: null,
+export const productFilm = {
+  video: "/videos/product-film.mp4",
+  poster: "/videos/product-film.jpg",
+  guide: "/videos/product-film.en.vtt",
+  transcript:
+    "The film opens with the steps involved in reaching someone during an emergency: unlock, find a number, type a message. It then presents LIMBUZZ setup: add trusted contacts, choose a primary contact and grant permissions. A three-second SOS hold leads to a composed demonstration of an active session, a primary-contact call and SMS alerts. A separate location message and map are shown; sensitive number and coordinate details are blurred in this website version. The film then shows local recording, ending the session with an all-clear message, and reviewing session history and available audio. It closes with the offline-first message and LIMBUZZ identity.\n\nThe film is a product presentation, not verification of delivery or of a particular Android release. Its call-first editing does not indicate the actual order: initial SMS is attempted before the call. Location depends on permission and a usable fix. Texts and calls require cellular service, a suitable SIM, permissions and applicable carrier balance; charges may apply. Audio stays on the device unless separately shared. An all-clear is not independent proof of safety.",
+};
+
+export const invitationMedia = {
+  video: "/videos/founding-members.mp4",
+  poster: "/videos/founding-members.jpg",
+  captions: "/videos/founding-members.en.vtt",
+  transcript:
+    "On screen: a LIMBUZZ presenter speaks to camera. An Instagram profile briefly appears when she mentions the link in the bio. On this website, use the Become a tester link to open the application.\n\nThere’s a lot that goes into building a product, especially when you’re trying to solve a problem that affects people’s everyday lives. We’ve spent a lot of time building, testing and refining LIMBUZZ, and we’re finally at a point where we’re ready to bring more people into the process. But here’s something we’ve always believed: building a solution isn’t just about what we think people would need. It’s also about listening to the people who understand the problem. Personal safety is something many people have to think about in their everyday lives, and we know that a product addressing these challenges needs to be practical, useful and easy to use when it matters. And that’s why we’re opening our MVP to a group of Android users who are willing to experience it, test the features in a controlled setting and give us honest feedback. Like, honest feedback. We want to also know what works, what doesn’t, what could be better, and what we’ve overlooked. Your feedback will help us improve what we’re building. If you’re an Android user and you’d like to be among our first LIMBUZZ Founding Members, register through the link in our bio. And we’re not stopping there. We’re open to connecting with content creators, influencers, organizations, service providers and potential strategic partners who share our vision and would like to contribute to what we’re building. If this sounds like you, reach out to us at info@limbuzztech.com. We’re building LIMBUZZ with a real problem in mind and would love to have you be part of the journey.",
 };

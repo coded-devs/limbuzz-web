@@ -8,9 +8,10 @@ export const emergencyFlow = [
   },
   {
     title: "Text first. Then call.",
-    summary: "Attempts to reach your people, never delivery confirmations.",
+    summary:
+      "LIMBUZZ sends the alert, then makes the call. Getting through isn’t guaranteed.",
     description:
-      "Your phone starts text alerts to your chosen contacts, then a call to your primary contact. These are attempts to reach them, not delivery confirmations.",
+      "LIMBUZZ uses your phone to send an emergency text to your chosen contacts, then call your main emergency contact. Messages may not arrive and calls may go unanswered. If you allow location access and your phone can find your position, LIMBUZZ can send it in another text. The first alert doesn’t wait for your location.",
     label: "Reach out",
   },
   {

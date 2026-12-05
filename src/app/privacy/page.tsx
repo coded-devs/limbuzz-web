@@ -42,6 +42,12 @@ export default function Privacy() {
         Hosting logs and any future services must be reviewed before public
         launch.
       </p>
+      <p>
+        The tester application opens a separate Google Form. Information you
+        submit there is handled through Google Forms and by the LIMBUZZ testing
+        team, rather than collected by this website. Review the form’s
+        explanation before sharing your details.
+      </p>
       <h2>Before publication</h2>
       <p>
         The owner must approve the legal entity, privacy contact, retention and

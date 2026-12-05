@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight, Smartphone } from "lucide-react";
-import { communityUrl } from "@/config/site";
+import { testerFormUrl } from "@/content/testing";
 import { isPublicRelease, release } from "@/config/release";
 import { ConnectionGraphic } from "./connection-graphic";
 
@@ -38,16 +38,9 @@ export function Hero() {
                 <ArrowDown size={19} aria-hidden="true" />
               </a>
             )}
-            <a
-              className="button button-quiet"
-              href={communityUrl?.href ?? "#community"}
-            >
-              Join the community
-              {communityUrl ? (
-                <ArrowUpRight size={18} aria-hidden="true" />
-              ) : (
-                <ArrowDown size={18} aria-hidden="true" />
-              )}
+            <a className="button button-quiet" href={testerFormUrl}>
+              Become a tester
+              <ArrowUpRight size={18} aria-hidden="true" />
             </a>
           </div>
           <p className="availability">

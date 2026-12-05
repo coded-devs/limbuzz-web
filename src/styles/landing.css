@@ -481,17 +481,57 @@
   font-size: 0.8rem;
   margin-top: 16px;
 }
+.product-film-section {
+  padding-block: 64px 32px;
+  background: var(--canvas);
+}
+.product-film-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.product-film-heading h2 {
+  font-size: clamp(2rem, 3.4vw, 3.25rem);
+  max-width: 16ch;
+}
+.product-film-heading p {
+  max-width: 30ch;
+  font-size: 0.95rem;
+}
+.product-film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: var(--navy);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.product-film figcaption {
+  font-size: 0.75rem;
+  color: var(--muted);
+  max-width: 100ch;
+  margin-top: 18px;
+}
+.product-film .media-transcript {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
 .trust-section {
-  padding-block: 96px 44px;
+  padding-block: 80px;
+  background: var(--paper);
 }
 .trust-layout {
   display: grid;
-  grid-template-columns: 1.6fr 0.7fr;
-  gap: 38px 100px;
-  align-items: center;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 40px 96px;
+  align-items: start;
 }
 .trust-copy h2 {
-  font-size: clamp(2.5rem, 4vw, 4rem);
+  font-size: clamp(2.4rem, 3.65vw, 3.5rem);
 }
 .trust-copy h2 span {
   color: var(--ink-blue);
@@ -502,7 +542,7 @@
   font-size: 1rem;
 }
 .trust-facts {
-  margin-top: 28px;
+  min-width: 0;
 }
 .trust-facts article {
   display: grid;
@@ -525,7 +565,7 @@
   line-height: 1.8;
 }
 .trust-copy .text-link {
-  margin-top: 8px;
+  margin-top: 26px;
   font-size: 0.85rem;
 }
 .trust-limit {
@@ -533,59 +573,6 @@
   font-size: 0.75rem;
   border-top: 1px solid var(--border);
   padding-top: 22px;
-}
-.product-media {
-  margin: 0 auto;
-  min-width: 0;
-  width: 100%;
-  max-width: 300px;
-}
-.media-awaiting {
-  max-width: 230px;
-}
-.media-pending {
-  position: relative;
-  aspect-ratio: 9 / 16;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  background: #eaf3f9;
-  color: var(--navy);
-  border: 1px solid #cadce9;
-}
-.media-pending-label {
-  position: absolute;
-  inset: 20px 0 auto;
-  text-align: center;
-  font-size: 0.7rem;
-  color: var(--muted);
-}
-.media-pending strong {
-  font: 500 2.2rem/1.05 var(--font-space);
-  letter-spacing: -0.05em;
-  text-align: center;
-}
-.media-pending-caption {
-  position: absolute;
-  inset: auto 10px 20px;
-  text-align: center;
-  font-size: 0.7rem;
-  color: var(--muted);
-}
-.product-media figcaption {
-  color: var(--muted);
-  font-size: 0.75rem;
-  line-height: 1.7;
-  margin-top: 16px;
-  max-width: 31ch;
-}
-.product-media video {
-  display: block;
-  width: 100%;
-  aspect-ratio: 9 / 16;
-  object-fit: contain;
-  background: var(--navy);
 }
 .media-transcript {
   margin-top: 12px;
@@ -604,8 +591,8 @@
 .community-layout {
   display: grid;
   grid-template-columns: 1.45fr 0.75fr;
-  gap: 100px;
-  align-items: center;
+  gap: 44px 100px;
+  align-items: start;
 }
 .community-copy h2 {
   font-size: clamp(2.3rem, 3.8vw, 3.6rem);
@@ -619,10 +606,12 @@
 .community-invitation .button:disabled {
   background: transparent;
   color: #3d6079;
-  border-color: #8baac0;
+  border-color: transparent;
+  padding: 4px 0;
+  min-height: 36px;
 }
 .community-invitation > p {
-  margin-top: 14px;
+  margin-top: 0;
   font-size: 0.8rem;
   line-height: 1.7;
   color: #3d6079;
@@ -630,8 +619,66 @@
 .community-note {
   color: #3d6079;
   font-size: 0.75rem;
-  max-width: 32ch;
-  margin-top: 28px;
+  max-width: 50ch;
+  margin-top: 8px;
+}
+.tester-invitation {
+  margin-top: 36px;
+}
+.tester-invitation h3 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+.tester-invitation > p {
+  max-width: 49ch;
+  color: #355c77;
+  font-size: 0.95rem;
+}
+.tester-invitation .button {
+  margin-top: 24px;
+}
+.tester-invitation .tester-note {
+  font-size: 0.75rem;
+  margin-top: 14px;
+}
+.community-join {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  border-top: 1px solid #b6cfdf;
+  padding-top: 26px;
+}
+.community-join h3 {
+  font-size: 1.1rem;
+}
+.community-join .community-note {
+  margin-top: 8px;
+}
+.invitation-media {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  align-self: start;
+}
+.invitation-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  border-radius: 14px;
+  background: var(--navy);
+}
+.invitation-media figcaption {
+  font-size: 0.8rem;
+  margin-top: 14px;
+  color: #355c77;
+}
+.invitation-media .media-transcript {
+  color: #355c77;
+  font-size: 0.8rem;
 }
 .faq-section {
   padding-block: 100px;
@@ -729,13 +776,10 @@
   }
   .trust-layout {
     gap: 32px 40px;
-    grid-template-columns: 1.4fr 0.7fr;
+    grid-template-columns: 1fr 1fr;
   }
   .trust-copy h2 {
-    font-size: 2.7rem;
-  }
-  .media-pending strong {
-    font-size: 1.8rem;
+    font-size: 2.4rem;
   }
   .community-layout {
     grid-template-columns: 1.2fr 0.8fr;
@@ -753,6 +797,18 @@
   }
 }
 @media (max-width: 650px) {
+  .product-film-section {
+    padding-block: 48px 12px;
+  }
+  .product-film-heading {
+    flex-direction: column;
+    align-items: start;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .product-film-heading h2 {
+    max-width: 14ch;
+  }
   .hero-layout {
     display: flex;
     flex-direction: column;
@@ -810,21 +866,18 @@
     max-width: 24ch;
   }
   .trust-section {
-    padding-block: 60px 32px;
+    padding-block: 56px;
   }
   .trust-layout {
     grid-template-columns: 1fr;
     gap: 32px;
   }
   .trust-copy h2 {
-    font-size: 2.6rem;
+    font-size: clamp(2.2rem, 9.7vw, 2.65rem);
   }
   .trust-description {
     margin-top: 22px;
     font-size: 0.95rem;
-  }
-  .trust-facts {
-    margin-top: 24px;
   }
   .trust-facts article {
     gap: 16px;
@@ -838,19 +891,6 @@
   }
   .trust-copy .text-link {
     font-size: 0.8rem;
-  }
-  .media-awaiting {
-    max-width: 190px;
-  }
-  .media-pending strong {
-    font-size: 1.7rem;
-  }
-  .product-media figcaption {
-    font-size: 0.8rem;
-    margin: 0;
-  }
-  .media-ready figcaption {
-    margin-top: 14px;
   }
   .trust-limit {
     font-size: 0.75rem;
@@ -870,8 +910,12 @@
     font-size: 0.95rem;
     margin-top: 20px;
   }
+  .community-join {
+    flex-direction: column;
+    align-items: start;
+    gap: 16px;
+  }
   .community-note {
-    margin-top: 18px;
     max-width: none;
   }
   .faq-section {

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { testerFormUrl } from "@/content/testing";
 const links = [
   ["How it works", "/#how-it-works"],
   ["Our approach", "/#privacy"],
@@ -65,10 +66,10 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <Link href="/download" className="header-cta">
-          Android release
+        <a href={testerFormUrl} className="header-cta">
+          Become a tester
           <ArrowUpRight size={16} aria-hidden="true" />
-        </Link>
+        </a>
         <button
           className="menu-toggle"
           ref={trigger}
@@ -86,7 +87,11 @@ export function Header() {
         aria-label="Mobile navigation"
         hidden={!open}
       >
-        {[...links, ["Android release", "/download"]].map(([label, href]) => (
+        {[
+          ...links,
+          ["Become a tester", testerFormUrl],
+          ["Android release", "/download"],
+        ].map(([label, href]) => (
           <Link key={href} href={href} onClick={() => setOpen(false)}>
             {label}
           </Link>

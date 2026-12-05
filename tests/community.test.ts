@@ -13,8 +13,8 @@ function renderCommunity(url: string) {
       `
     const { createElement } = require('react');
     const { renderToStaticMarkup } = require('react-dom/server');
-    const { Community } = require('./src/components/landing/community.tsx');
-    console.log(renderToStaticMarkup(createElement(Community)));
+    const { CommunityAction } = require('./src/components/landing/community.tsx');
+    console.log(renderToStaticMarkup(createElement(CommunityAction)));
   `,
     ],
     {

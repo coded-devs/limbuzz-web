@@ -1,5 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { communityUrl } from "@/config/site";
+import { testerFormUrl } from "@/content/testing";
+import { invitationMedia } from "@/content/media";
 
 export function CommunityAction() {
   return communityUrl ? (
@@ -36,16 +38,60 @@ export function Community() {
             be a privilege.
           </h2>
           <p>
-            Everyone deserves a way to reach out. Join the LIMBUZZ community for
-            conversations about personal safety, everyday preparedness and
-            looking out for one another.
+            Everyone deserves a way to reach out. Let’s build it with the people
+            who will use it.
           </p>
+          <div className="tester-invitation" id="testing">
+            <h3>Become a founding tester.</h3>
+            <p>
+              We’re inviting Android users to a 10-day testing programme. Try
+              LIMBUZZ in controlled simulations with consenting contacts, and
+              tell us what works and what needs to be better.
+            </p>
+            <a href={testerFormUrl} className="button">
+              Become a tester
+              <ArrowUpRight size={19} aria-hidden="true" />
+            </a>
+            <p className="tester-note">
+              Apply through Google Forms. Registration doesn’t guarantee
+              selection. Selected testers receive instructions and private test
+              access.
+            </p>
+          </div>
         </div>
+        <figure className="invitation-media">
+          <video
+            controls
+            playsInline
+            preload="none"
+            width="720"
+            height="1280"
+            poster={invitationMedia.poster}
+            aria-label="An invitation to help shape LIMBUZZ"
+          >
+            <source src={invitationMedia.video} type="video/mp4" />
+            <track
+              kind="captions"
+              src={invitationMedia.captions}
+              srcLang="en"
+              label="English"
+            />
+            Your browser does not support video. Read the invitation below.
+          </video>
+          <figcaption>An invitation from LIMBUZZ.</figcaption>
+          <details className="media-transcript">
+            <summary>Read the invitation</summary>
+            <p>{invitationMedia.transcript}</p>
+          </details>
+        </figure>
         <div className="community-join">
+          <div>
+            <h3>Keep the conversation going.</h3>
+            <p className="community-note">
+              Our community is for conversation, not emergency response.
+            </p>
+          </div>
           <CommunityAction />
-          <p className="community-note">
-            For conversation. Not an emergency response channel.
-          </p>
         </div>
       </div>
     </section>

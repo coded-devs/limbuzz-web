@@ -5,6 +5,7 @@ import { HowItWorks } from "@/components/landing/how-it-works";
 import { Trust } from "@/components/landing/trust";
 import { Community } from "@/components/landing/community";
 import { FAQ } from "@/components/landing/faq";
+import { ProductFilm } from "@/components/landing/product-film";
 
 export const metadata: Metadata = { alternates: canonical("/") };
 export default function Home() {
@@ -12,6 +13,7 @@ export default function Home() {
     <>
       <Hero />
       <HowItWorks />
+      <ProductFilm />
       <Trust />
       <Community />
       <FAQ />

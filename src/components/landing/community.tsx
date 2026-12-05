@@ -54,8 +54,8 @@ export function Community() {
             </a>
             <p className="tester-note">
               Apply through Google Forms. Registration doesn’t guarantee
-              selection. Selected testers receive instructions and private test
-              access.
+              selection. Selected testers receive instructions for the 10-day
+              programme.
             </p>
           </div>
         </div>

@@ -83,6 +83,25 @@
 .release-panel > p {
   font-size: 1rem;
 }
+.release-panel .mvp-build-note {
+  font-size: 0.8rem;
+  color: var(--muted);
+  border-left: 2px solid var(--blue);
+  padding-left: 14px;
+}
+.mvp-panel {
+  padding: 32px;
+}
+.mvp-panel .release-panel-heading {
+  margin-bottom: 24px;
+}
+.mvp-panel h2 {
+  margin-bottom: 16px;
+}
+.release-panel .checksum summary {
+  cursor: pointer;
+  min-height: 44px;
+}
 .release-panel .release-pending-details {
   padding-block: 24px;
   border-block: 1px solid var(--border);

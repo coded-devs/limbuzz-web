@@ -37,7 +37,7 @@ Leave `.env.example` unchanged and optionally copy it to ignored `.env.local`. B
 
 The owner-approved tester Google Form lives in src/content/testing.ts, separate from the community invitation and APK distribution. The portrait invitation uses public/videos/ and src/content/media.ts. ASSETS.md records provenance and the landscape film’s redactions and demonstration qualifications.
 
-No domain is confirmed. Changing configuration does not authorize deployment. Public release configuration remains disabled; see SYSTEM.md before any distribution work.
+No domain is confirmed. Changing configuration does not authorize deployment. The owner-approved v1.0.1 testing download is configured in src/config/mvp-build.ts and clearly labeled a debug-signed Android MVP for controlled tests. The separate verified-public-release gate remains disabled and still rejects the known internal artifact. The external APK is not committed or served here; the internal local route remains restricted. See SYSTEM.md before changing distribution.
 
 ## Source map
 

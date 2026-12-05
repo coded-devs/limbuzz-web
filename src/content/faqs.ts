@@ -24,8 +24,8 @@ export const faqs = [
     "Emergency contacts, session history and recordings are stored on your phone. SMS and calls travel through your carrier. You don’t need an account to use SOS.",
   ],
   [
-    "How will I install the Android APK?",
-    "When the public release is available, follow this site’s installation guide. Verify the published SHA-256 checksum, keep Android security checks enabled, and turn off the temporary installation permission afterward. Never bypass a security warning.",
+    "How do I install the Android MVP?",
+    "Download the MVP test build from this site’s download page and follow the installation guide. Compare its SHA-256 checksum with the value shown, keep Android security checks enabled, and turn off the temporary installation permission afterward. Use it only in controlled tests with consenting contacts. Never bypass a security warning.",
   ],
   [
     "Does LIMBUZZ replace emergency services?",

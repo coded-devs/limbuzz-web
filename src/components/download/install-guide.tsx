@@ -1,11 +1,11 @@
 export function InstallGuide() {
   return (
     <div className="install-guide">
-      <p className="eyebrow">When the public release is ready</p>
+      <p className="eyebrow">Before you test</p>
       <h2>
         From download
         <br />
-        to ready for SOS.
+        to a controlled test.
       </h2>
 
       <ol>
@@ -20,7 +20,7 @@ export function InstallGuide() {
           ],
           [
             "Install, then prepare",
-            "Open the APK, install LIMBUZZ, then turn off that installation permission. Add your contacts and review the app’s permissions.",
+            "Open the APK, install LIMBUZZ, then turn off that installation permission. Add consenting test contacts and review the app’s permissions. Never call real emergency services during a test.",
           ],
         ].map(([title, text]) => (
           <li key={title}>

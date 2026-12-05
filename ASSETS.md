@@ -31,7 +31,7 @@ A genuine Android recording or screenshot can be considered when supplied and wh
 ## Other launch inputs
 
 - Community: the owner confirms an existing community and requests that `COMMUNITY_URL` remain blank for now. Platform, invitation and member count are unspecified. The hero leads to the real community chapter; its join control is disabled with visible pending-invitation copy. A verified HTTPS invitation activates the real link through existing configuration.
-- Release: no approved public APK destination or independently verified release bundle. Requirements and internal-build protections belong to SYSTEM.md. The external APK is not a website asset.
+- Release: the owner supplied the downloads.limbuzztech.com v1.0.1 APK URL, recorded with observed version, compatibility, byte size and checksum in src/config/mvp-build.ts. The owner confirmed 2026-12-04 as the release date and attested public approval and standalone phone launch. Signing-certificate inspection found Android Debug and a byte-for-byte match to the internal artifact, so the verified public-release gate remains disabled. On 2026-12-05 the owner authorized a separate, openly accessible external MVP download for controlled testers, explicitly labeled debug-signed. The binary was inspected in memory and remains outside the website repository. Requirements and internal-build protections belong to SYSTEM.md. The external APK is not a website asset.
 - Support/legal: confirmed official support contact, legal entity, approved policies and related wording are still needed before public launch.
 - Domain: no custom origin is confirmed. Do not generate QR codes or public URLs from a guess.
 

@@ -1,6 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { isPublicRelease, release, type Release } from "../src/config/release";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { ReleaseAction } from "../src/components/download/release-panel";
+import { internalApk } from "../src/config/internal-apk";
+import { mvpBuild } from "../src/config/mvp-build";
+import { MvpBuildPanel } from "../src/components/download/mvp-build-panel";
 const verified: Release = {
   verified: true,
   signing: "release",
@@ -14,9 +20,27 @@ const verified: Release = {
   publishedAt: "2026-11-22",
   notes: ["Owner-verified release"],
 };
-test("shipping config never exposes an APK", () => {
+test("the hosted debug artifact is not offered as a public download", () => {
   assert.equal(isPublicRelease(release), false);
-  assert.equal(release.publicUrl, null);
+  const html = renderToStaticMarkup(createElement(ReleaseAction));
+  assert.match(html, /<button[^>]*disabled=""/);
+  assert.doesNotMatch(html, /href=/);
+});
+
+test("MVP access is an explicitly labeled external test download", () => {
+  const html = renderToStaticMarkup(createElement(MvpBuildPanel));
+  assert.ok(html.includes(`href="${mvpBuild.url}"`));
+  assert.match(html, /Download MVP test build/);
+  assert.match(html, /Debug-signed MVP for testing/);
+  assert.doesNotMatch(html, /\/api\/internal-build|Public release/);
+  assert.equal(new URL(mvpBuild.url).protocol, "https:");
+});
+
+test("the known internal artifact cannot pass with mistaken release attestations", () => {
+  assert.equal(
+    isPublicRelease({ ...verified, sha256: internalApk.sha256 }),
+    false,
+  );
 });
 test("complete owner-verified release enables download", () => {
   assert.equal(isPublicRelease(verified), true);

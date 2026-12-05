@@ -33,10 +33,10 @@ export function Hero() {
                 <ArrowUpRight size={19} aria-hidden="true" />
               </Link>
             ) : (
-              <a href="#how-it-works" className="button">
-                See how SOS works
-                <ArrowDown size={19} aria-hidden="true" />
-              </a>
+              <Link href="/download" className="button">
+                Try the Android MVP
+                <ArrowUpRight size={19} aria-hidden="true" />
+              </Link>
             )}
             <a className="button button-quiet" href={testerFormUrl}>
               Become a tester
@@ -49,7 +49,7 @@ export function Hero() {
             {available ? (
               "Public release available"
             ) : (
-              <Link href="/download">Public release in preparation</Link>
+              <Link href="/download">Test build available</Link>
             )}
           </p>
         </div>

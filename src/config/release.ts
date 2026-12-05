@@ -1,3 +1,5 @@
+import { internalApk } from "./internal-apk";
+
 export type Release = {
   verified: boolean;
   signing: "unverified" | "release" | "debug";
@@ -13,6 +15,8 @@ export type Release = {
 };
 
 // Owner verification is required: this flag is an attestation, not signature inspection.
+// Verified public releases are separate from the owner-approved external MVP build.
+// MVP metadata and its clearly labeled testing link live in mvp-build.ts.
 export const release: Release = {
   verified: false,
   signing: "unverified",
@@ -31,7 +35,8 @@ export function isPublicRelease(candidate: Release): boolean {
   if (
     !candidate.verified ||
     candidate.signing !== "release" ||
-    !candidate.publicUrl
+    !candidate.publicUrl ||
+    candidate.sha256?.toLowerCase() === internalApk.sha256
   )
     return false;
   try {

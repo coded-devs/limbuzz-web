@@ -13,9 +13,9 @@ if (
 )
   throw new Error("SITE_URL must be an approved HTTPS origin");
 export const description =
-  "An Android personal-safety app that helps you alert trusted contacts with SMS, a call and location when available. Cellular service is required.";
+  "LIMBUZZ is a personal safety app that helps you alert the people you trust when you need help.";
 
-// Prelaunch previews have no canonical production identity until an origin is approved.
+// Local and preview builds omit a canonical origin until the site URL is configured.
 export function canonical(path: string): Metadata["alternates"] {
   return siteUrl ? { canonical: new URL(path, siteUrl).href } : undefined;
 }

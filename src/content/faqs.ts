@@ -1,34 +1,30 @@
 export const faqs = [
   [
+    "What happens when I start SOS?",
+    "Hold SOS for three seconds. LIMBUZZ tries to text your chosen contacts, then call your main contact. Let go early and nothing starts.",
+  ],
+  [
     "Do my contacts need the app?",
-    "No. LIMBUZZ uses ordinary text messages and phone calls. Your contacts don’t need the app. Talk with them beforehand about what an alert from you means and how they might respond.",
+    "No. They can receive ordinary text messages and calls. Tell them ahead of time what an alert means and how they might respond.",
   ],
   [
-    "Do I need an internet connection?",
-    "You don’t need internet to start SOS, send SMS or place calls. Cellular service is still required. Recipients need connectivity to open a map link.",
+    "Does SOS work without mobile data?",
+    "SOS uses SMS and calls, not mobile data. Cellular service, phone permissions and available carrier balance are still required. Charges may apply.",
   ],
   [
-    "Will I be charged for SMS or calls?",
-    "Your carrier’s SMS and call charges apply. Alerts, location updates, retries, and all-clear messages can incur charges; multipart messages may count as several SMS. Check your plan and available balance.",
-  ],
-  [
-    "What if my location is unavailable?",
-    "The first text goes ahead without waiting for GPS. With permission and a usable current location, a separate location message can follow.",
-  ],
-  [
-    "Why does LIMBUZZ ask for microphone access?",
-    "Microphone access enables local emergency audio recording. If permission is unavailable, recording cannot start, but SMS and calling can still proceed. Audio is not automatically uploaded or sent to contacts.",
+    "When is my location shared?",
+    "The first alert doesn’t wait for location. If you allow permission and your phone can find your position, a separate text with a map link can follow. Opening the map needs internet access.",
   ],
   [
     "Where is my information stored?",
-    "Emergency contacts, session history and recordings are stored on your phone. SMS and calls travel through your carrier. You don’t need an account to use SOS.",
+    "Contacts, session history and recordings are stored on your phone. SMS and calls go through your carrier. You don’t need an account to use SOS.",
   ],
   [
-    "How do I install the Android MVP?",
-    "Download the MVP test build from this site’s download page and follow the installation guide. Compare its SHA-256 checksum with the value shown, keep Android security checks enabled, and turn off the temporary installation permission afterward. Use it only in controlled tests with consenting contacts. Never bypass a security warning.",
+    "How do I install the app?",
+    "Download the APK, open it on your Android phone and follow the prompts. Android may ask you to allow installs from your browser; turn that permission off afterward. Keep security checks on and stop if you see a warning you don’t understand. It needs Android 7 or newer on a compatible phone.",
   ],
   [
-    "Does LIMBUZZ replace emergency services?",
-    "No. LIMBUZZ is a communication tool for contacting people you trust. It does not dispatch emergency services or guarantee notification, response, rescue, or safety. Contact local emergency services directly when needed.",
+    "Does LIMBUZZ contact emergency services?",
+    "No. LIMBUZZ contacts people you choose. It cannot guarantee a message arrives, a call is answered or help comes. Contact local emergency services directly when needed.",
   ],
 ] as const;

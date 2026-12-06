@@ -36,7 +36,7 @@ export const metadata: Metadata = {
             url: new URL("/opengraph-image.png", siteUrl).href,
             width: 1200,
             height: 630,
-            alt: "LIMBUZZ. Critical information. People you trust.",
+            alt: "LIMBUZZ personal safety app",
           },
         ]
       : [],

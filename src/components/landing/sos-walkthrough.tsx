@@ -106,8 +106,8 @@ export function SOSWalkthrough() {
           ))}
         </ol>
         <p className="walkthrough-preparation">
-          First, choose your contacts, pick a primary contact and allow
-          permissions. Let your people know what an alert means.
+          Set up your contacts and permissions ahead of time. Tell them how to
+          respond.
         </p>
       </div>
       <noscript>
@@ -121,7 +121,7 @@ export function SOSWalkthrough() {
       </noscript>
       <div className="device-story">
         <p className="demo-disclaimer" id="demo-disclaimer">
-          Interactive concept &middot; Not the app interface
+          Interactive demonstration. Nothing is sent, called or recorded.
         </p>
         <div className="demo-device">
           <div className="demo-panel">
@@ -245,12 +245,8 @@ export function SOSWalkthrough() {
                 ) : (
                   <div className="ending-demo">
                     <History size={64} strokeWidth={1} aria-hidden="true" />
-                    <h4>
-                      An ending.
-                      <br />
-                      And a record.
-                    </h4>
-                    <p>All-clear requested for alerted contacts.</p>
+                    <h4>Session closed.</h4>
+                    <p>Your phone asks to send an all-clear.</p>
                     <p>
                       Session history and permitted recordings stay on your
                       phone.

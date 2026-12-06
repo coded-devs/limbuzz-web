@@ -1,12 +1,11 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { testerFormUrl } from "@/content/testing";
+import { mvpBuild } from "@/config/mvp-build";
 const links = [
   ["How it works", "/#how-it-works"],
-  ["Our approach", "/#privacy"],
+  ["What to expect", "/#privacy"],
   ["Community", "/#community"],
   ["FAQ", "/#faq"],
 ] as const;
@@ -66,9 +65,8 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <a href={testerFormUrl} className="header-cta">
-          Become a tester
-          <ArrowUpRight size={16} aria-hidden="true" />
+        <a href={mvpBuild.url} className="header-cta">
+          Download App
         </a>
         <button
           className="menu-toggle"
@@ -87,15 +85,14 @@ export function Header() {
         aria-label="Mobile navigation"
         hidden={!open}
       >
-        {[
-          ...links,
-          ["Become a tester", testerFormUrl],
-          ["Android release", "/download"],
-        ].map(([label, href]) => (
+        {links.map(([label, href]) => (
           <Link key={href} href={href} onClick={() => setOpen(false)}>
             {label}
           </Link>
         ))}
+        <a href={mvpBuild.url} onClick={() => setOpen(false)}>
+          Download App
+        </a>
       </nav>
     </header>
   );

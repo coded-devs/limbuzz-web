@@ -1,11 +1,8 @@
-import Link from "next/link";
-import { ArrowDown, ArrowUpRight, Smartphone } from "lucide-react";
-import { testerFormUrl } from "@/content/testing";
-import { isPublicRelease, release } from "@/config/release";
-import { ConnectionGraphic } from "./connection-graphic";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { mvpBuild } from "@/config/mvp-build";
+import { communityUrl } from "@/config/site";
 
 export function Hero() {
-  const available = isPublicRelease(release);
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="container hero-layout">
@@ -23,47 +20,47 @@ export function Hero() {
         </div>
         <div className="hero-copy">
           <p className="hero-description">
-            Hold SOS for three seconds. LIMBUZZ helps your Android phone text
-            your trusted contacts, then call your primary contact.
+            LIMBUZZ is a personal safety app that helps you alert the people you
+            trust when you need help.
           </p>
-          <div className="hero-actions">
-            {available ? (
-              <Link href="/download" className="button">
-                Get LIMBUZZ for Android
-                <ArrowUpRight size={19} aria-hidden="true" />
-              </Link>
-            ) : (
-              <Link href="/download" className="button">
-                Try the Android MVP
-                <ArrowUpRight size={19} aria-hidden="true" />
-              </Link>
-            )}
-            <a className="button button-quiet" href={testerFormUrl}>
-              Become a tester
-              <ArrowUpRight size={18} aria-hidden="true" />
+          <div className="hero-actions" id="download">
+            <a
+              href={mvpBuild.url}
+              className="button"
+              aria-describedby="download-disclosure"
+            >
+              Download App
+              <ArrowUpRight size={19} aria-hidden="true" />
             </a>
-          </div>
-          <p className="availability">
-            <Smartphone size={14} aria-hidden="true" /> Android MVP{" "}
-            <span aria-hidden="true">·</span>{" "}
-            {available ? (
-              "Public release available"
+            {communityUrl ? (
+              <a
+                className="button button-quiet"
+                href={communityUrl.href}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Join Community
+                <ArrowUpRight size={18} aria-hidden="true" />
+              </a>
             ) : (
-              <Link href="/download">Test build available</Link>
+              <a className="button button-quiet" href="#community">
+                Join Community
+                <ArrowDown size={18} aria-hidden="true" />
+              </a>
             )}
+          </div>
+          <p className="availability" id="download-disclosure">
+            Early Android build. Don’t rely on it in an emergency.
           </p>
         </div>
-        <figure className="hero-connection">
-          <ConnectionGraphic />
-        </figure>
       </div>
       <div className="container hero-footnote">
-        <a href="#privacy">
-          Made for real life <ArrowDown size={16} aria-hidden="true" />
+        <a href="#how-it-works">
+          See how it works <ArrowDown size={16} aria-hidden="true" />
         </a>
         <p>
-          SMS without mobile data.
-          <span>Cellular service and permissions still required.</span>
+          SOS uses SMS and calls, not mobile data.
+          <span>Cellular service is required.</span>
         </p>
       </div>
     </section>

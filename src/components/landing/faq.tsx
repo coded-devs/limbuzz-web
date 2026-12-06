@@ -1,6 +1,5 @@
 import { faqs } from "@/content/faqs";
-import { Plus, ArrowUpRight } from "lucide-react";
-import Link from "next/link";
+import { Plus } from "lucide-react";
 
 export function FAQ() {
   return (
@@ -12,10 +11,7 @@ export function FAQ() {
             <br />
             Clear answers.
           </h2>
-          <Link href="/support" className="text-link">
-            LIMBUZZ support
-            <ArrowUpRight size={17} aria-hidden="true" />
-          </Link>
+          <p>About setup, SOS and what to expect.</p>
         </div>
         <div className="faq-list">
           {faqs.map(([question, answer]) => (

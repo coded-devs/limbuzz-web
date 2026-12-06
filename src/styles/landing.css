@@ -5,8 +5,7 @@
 }
 .hero-layout {
   display: grid;
-  grid-template-columns: 1fr 1.08fr;
-  column-gap: 70px;
+  grid-template-columns: minmax(0, 1fr);
   row-gap: 36px;
   align-items: center;
   padding-block: 60px 48px;
@@ -75,33 +74,6 @@
   margin-top: 18px;
   font-size: 0.7rem;
   color: var(--muted);
-}
-.hero-connection {
-  margin: 0;
-  align-self: center;
-}
-.connection-graphic {
-  display: block;
-  width: 100%;
-}
-.connection-label {
-  font:
-    500 15px var(--font-space),
-    sans-serif;
-}
-.connection-path {
-  animation: trace-connection 1.8s ease-out both;
-}
-.path-last {
-  animation-delay: 0.15s;
-}
-@keyframes trace-connection {
-  from {
-    stroke-dasharray: 0 800;
-  }
-  to {
-    stroke-dasharray: 800 0;
-  }
 }
 .hero-footnote {
   display: flex;
@@ -564,16 +536,6 @@
   font-size: 0.95rem;
   line-height: 1.8;
 }
-.trust-copy .text-link {
-  margin-top: 26px;
-  font-size: 0.85rem;
-}
-.trust-limit {
-  grid-column: 1 / -1;
-  font-size: 0.75rem;
-  border-top: 1px solid var(--border);
-  padding-top: 22px;
-}
 .media-transcript {
   margin-top: 12px;
   font-size: 0.85rem;
@@ -590,8 +552,8 @@
 }
 .community-layout {
   display: grid;
-  grid-template-columns: 1.45fr 0.75fr;
-  gap: 44px 100px;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 320px);
+  gap: 40px 80px;
   align-items: start;
 }
 .community-copy h2 {
@@ -616,51 +578,11 @@
   line-height: 1.7;
   color: #3d6079;
 }
-.community-note {
-  color: #3d6079;
-  font-size: 0.75rem;
-  max-width: 50ch;
-  margin-top: 8px;
-}
-.tester-invitation {
-  margin-top: 36px;
-}
-.tester-invitation h3 {
-  font-size: 1.3rem;
-  margin-bottom: 12px;
-}
-.tester-invitation > p {
-  max-width: 49ch;
-  color: #355c77;
-  font-size: 0.95rem;
-}
-.tester-invitation .button {
-  margin-top: 24px;
-}
-.tester-invitation .tester-note {
-  font-size: 0.75rem;
-  margin-top: 14px;
-}
-.community-join {
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 32px;
-  border-top: 1px solid #b6cfdf;
-  padding-top: 26px;
-}
-.community-join h3 {
-  font-size: 1.1rem;
-}
-.community-join .community-note {
-  margin-top: 8px;
-}
 .invitation-media {
   width: 100%;
   max-width: 320px;
-  margin: 0 auto;
-  align-self: start;
+  margin: 0;
+  justify-self: end;
 }
 .invitation-media video {
   display: block;
@@ -672,13 +594,17 @@
   background: var(--navy);
 }
 .invitation-media figcaption {
-  font-size: 0.8rem;
-  margin-top: 14px;
+  margin-top: 12px;
   color: #355c77;
+  font-size: 0.8rem;
 }
-.invitation-media .media-transcript {
-  color: #355c77;
-  font-size: 0.8rem;
+.community-join {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  border-top: 1px solid #b6cfdf;
+  padding-top: 22px;
 }
 .faq-section {
   padding-block: 100px;
@@ -692,8 +618,9 @@
 .faq-intro h2 {
   font-size: clamp(2.2rem, 3.4vw, 3.4rem);
 }
-.faq-intro .text-link {
-  margin-top: 25px;
+.faq-intro > p {
+  margin-top: 22px;
+  color: var(--muted);
 }
 .faq-list details {
   border-bottom: 1px solid var(--border);
@@ -750,8 +677,6 @@
 @media (max-width: 900px) {
   .hero-layout {
     padding-block: 42px;
-    column-gap: 24px;
-    grid-template-columns: 1.1fr 0.9fr;
   }
   .hero h1 {
     font-size: clamp(3rem, 7.2vw, 4.05rem);
@@ -782,8 +707,8 @@
     font-size: 2.4rem;
   }
   .community-layout {
-    grid-template-columns: 1.2fr 0.8fr;
-    gap: 40px;
+    gap: 32px;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
   }
   .community-copy h2 {
     font-size: 2.7rem;
@@ -848,10 +773,6 @@
     gap: 6px;
     margin-top: 14px;
   }
-  .hero-connection {
-    width: min(100%, 430px);
-    margin: 0 auto;
-  }
   .hero-footnote {
     padding-block: 14px 18px;
     gap: 16px;
@@ -889,19 +810,15 @@
   .trust-facts p {
     font-size: 0.9rem;
   }
-  .trust-copy .text-link {
-    font-size: 0.8rem;
-  }
-  .trust-limit {
-    font-size: 0.75rem;
-    padding-top: 20px;
-  }
   .community-section {
     padding-block: 48px;
   }
   .community-layout {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+  .invitation-media {
+    justify-self: center;
   }
   .community-copy h2 {
     font-size: clamp(2.1rem, 10.6vw, 2.65rem);
@@ -914,9 +831,8 @@
     flex-direction: column;
     align-items: start;
     gap: 16px;
-  }
-  .community-note {
-    max-width: none;
+    border-top: 0;
+    padding-top: 0;
   }
   .faq-section {
     padding-block: 64px;
@@ -928,7 +844,7 @@
   .faq-intro h2 {
     font-size: 2.6rem;
   }
-  .faq-intro .text-link {
+  .faq-intro > p {
     margin-top: 16px;
   }
   .faq-list summary {

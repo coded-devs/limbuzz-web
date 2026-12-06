@@ -16,7 +16,7 @@ function inspect(site = "", community = "") {
         const robots = require('./src/app/robots.ts').default;
         const sitemap = require('./src/app/sitemap.ts').default;
         console.log(JSON.stringify({
-          canonical: canonical('/download') ?? null,
+          canonical: canonical('/') ?? null,
           community: communityUrl?.href ?? null,
           robots: robots(),
           sitemap: sitemap(),
@@ -49,17 +49,12 @@ test("an approved origin supplies canonical and sitemap URLs", () => {
   assert.equal(result.status, 0, result.stderr);
   const actual = JSON.parse(result.stdout);
   assert.deepEqual(actual.canonical, {
-    canonical: "https://site.limbuzz.test/download",
+    canonical: "https://site.limbuzz.test/",
   });
   assert.equal(actual.community, "https://community.limbuzz.test/join");
-  assert.deepEqual(
-    actual.sitemap,
-    ["/", "/download", "/releases", "/support"].map((path) => ({
-      url: new URL(path, "https://site.limbuzz.test").href,
-    })),
-  );
+  assert.deepEqual(actual.sitemap, [{ url: "https://site.limbuzz.test/" }]);
   assert.deepEqual(actual.robots, {
-    rules: { userAgent: "*", allow: "/", disallow: ["/privacy", "/terms"] },
+    rules: { userAgent: "*", allow: "/" },
     sitemap: "https://site.limbuzz.test/sitemap.xml",
   });
 });

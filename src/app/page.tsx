@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { canonical } from "@/config/site";
 import { Hero } from "@/components/landing/hero";
 import { HowItWorks } from "@/components/landing/how-it-works";
-import { Trust } from "@/components/landing/trust";
+import { Features } from "@/components/landing/features";
 import { Community } from "@/components/landing/community";
 import { FAQ } from "@/components/landing/faq";
 import { ProductFilm } from "@/components/landing/product-film";
@@ -17,8 +17,8 @@ export default function Home() {
     <>
       <Hero />
       <HowItWorks />
+      <Features />
       <ProductFilm />
-      <Trust />
       <Community />
       <FAQ />
     </>

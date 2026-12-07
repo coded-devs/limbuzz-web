@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { communityUrl } from "@/config/site";
 import { DownloadAppTrigger } from "@/components/layout/download-app-trigger";
 
 export function Footer() {
@@ -7,36 +8,54 @@ export function Footer() {
     <footer className="footer">
       <div className="container">
         <div className="footer-top">
-          <div>
-            <Link href="/" className="brand">
-              <Image src="/brand/icon.png" alt="" width={38} height={38} />
-              <span>Limbuzz</span>
+          <div className="footer-brand-column">
+            <Link href="/" className="footer-brand" aria-label="Limbuzz home">
+              <Image
+                src="/brand/limbuzz-logo-white.svg"
+                alt="Limbuzz. Every second matters."
+                width={1153}
+                height={257}
+              />
             </Link>
           </div>
-          <nav aria-label="Footer navigation">
-            <DownloadAppTrigger
-              className="footer-download-link"
-              showAndroidMark={false}
-            />
-            <Link href="/#how-it-works">How it works</Link>
-            <Link href="/#privacy">Privacy &amp; data</Link>
-            <Link href="/#community">Community</Link>
-            <Link href="/#faq">FAQ &amp; help</Link>
-          </nav>
+
+          <div className="footer-column">
+            <h2 className="footer-heading">Explore</h2>
+            <nav aria-label="Explore">
+              <Link href="/#how-it-works">How it works</Link>
+              <Link href="/#privacy">Features</Link>
+              <Link href="/#faq">FAQ</Link>
+              <DownloadAppTrigger
+                className="footer-download-link"
+                showAndroidMark={false}
+              />
+            </nav>
+          </div>
+
+          <div className="footer-column">
+            <h2 className="footer-heading">Connect</h2>
+            <nav aria-label="Connect">
+              {communityUrl && (
+                <a
+                  href={communityUrl.href}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Join Community
+                </a>
+              )}
+            </nav>
+          </div>
         </div>
+
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Limbuzz</span>
-          <span>Contact local emergency services in an emergency.</span>
-          <a href="#main">Back to top ↑</a>
+          <span>
+            © {new Date().getFullYear()} Limbuzz Technologies and Innovations
+          </span>
+          <Link className="footer-privacy-link" href="/#privacy">
+            Privacy Policy
+          </Link>
         </div>
-        <p className="android-attribution">
-          The Android robot is reproduced or modified from work created and
-          shared by Google and used according to terms described in the{" "}
-          <a href="https://creativecommons.org/licenses/by/3.0/">
-            Creative Commons 3.0 Attribution License
-          </a>
-          .
-        </p>
       </div>
     </footer>
   );

@@ -1,4 +1,7 @@
-import { ArrowUpRight } from "lucide-react";
+"use client";
+
+import { useRef, useState } from "react";
+import { ArrowUpRight, Play } from "lucide-react";
 import { communityUrl } from "@/config/site";
 import { invitationMedia } from "@/content/media";
 
@@ -28,6 +31,9 @@ export function CommunityAction() {
 }
 
 export function Community() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [hasPlayed, setHasPlayed] = useState(false);
+
   return (
     <section
       id="community"
@@ -39,7 +45,7 @@ export function Community() {
           <h2 id="community-title">
             Safety shouldn’t
             <br />
-            be a privilege.
+            be <span className="hero-title-accent">a privilege.</span>
           </h2>
           <p>
             Join a community of people who care about personal safety and
@@ -48,25 +54,48 @@ export function Community() {
           <CommunityAction />
         </div>
         <figure className="invitation-media">
-          <video
-            controls
-            playsInline
-            preload="none"
-            width="720"
-            height="1280"
-            poster={invitationMedia.poster}
-            aria-label="A community invitation from Limbuzz"
-          >
-            <source src={invitationMedia.video} type="video/mp4" />
-            <track
-              kind="captions"
-              src={invitationMedia.captions}
-              srcLang="en"
-              label="English"
-            />
-            Your browser does not support video.
-          </video>
-          <figcaption>A message from Limbuzz.</figcaption>
+          <div className="invitation-player">
+            <video
+              ref={videoRef}
+              id="founder-message-video"
+              controls
+              playsInline
+              preload="none"
+              width="720"
+              height="1280"
+              poster={invitationMedia.poster}
+              aria-label="A message from our founder"
+              onPlay={() => setHasPlayed(true)}
+            >
+              <source src={invitationMedia.video} type="video/mp4" />
+              <track
+                kind="captions"
+                src={invitationMedia.captions}
+                srcLang="en"
+                label="English"
+              />
+              Your browser does not support video.
+            </video>
+            {!hasPlayed && (
+              <button
+                type="button"
+                className="invitation-media-play"
+                aria-label="Play the founder message"
+                aria-controls="founder-message-video"
+                onClick={() => {
+                  void videoRef.current?.play().catch(() => undefined);
+                }}
+              >
+                <Play
+                  size={27}
+                  fill="currentColor"
+                  strokeWidth={0}
+                  aria-hidden="true"
+                />
+              </button>
+            )}
+          </div>
+          <figcaption>A message from our founder.</figcaption>
         </figure>
       </div>
     </section>

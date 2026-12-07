@@ -33,7 +33,7 @@ export function Hero() {
             </a>
           )}
         </div>
-        <p className="hero-note">Reach the right people you need.</p>
+        <p className="hero-note">Every Second Matters.</p>
       </div>
     </section>
   );

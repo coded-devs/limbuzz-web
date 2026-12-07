@@ -1,30 +1,34 @@
 export const faqs = [
   [
-    "What happens when I start SOS?",
-    "Hold SOS for three seconds. Limbuzz tries to text your chosen contacts, then call your main contact. Let go early and nothing starts.",
+    "What is Limbuzz?",
+    "Limbuzz is a personal safety app that helps you reach your emergency contacts when you need help.",
   ],
   [
-    "Do my contacts need the app?",
-    "No. They can receive ordinary text messages and calls. Tell them ahead of time what an alert means and how they might respond.",
+    "Does Limbuzz work without internet?",
+    "Yes. Emergency texts and calls do not require an internet connection, but cellular service is required. Carrier charges may apply.",
   ],
   [
-    "Does SOS work without mobile data?",
-    "SOS uses SMS and calls, not mobile data. Cellular service, phone permissions and available carrier balance are still required. Charges may apply.",
+    "Do my emergency contacts need Limbuzz?",
+    "No. Your contacts can receive regular text messages and phone calls without installing the app.",
   ],
   [
-    "When is my location shared?",
-    "The first alert doesn’t wait for location. If you allow permission and your phone can find your position, a separate text with a map link can follow. Opening the map needs internet access.",
+    "Is Limbuzz available on iPhone?",
+    "Limbuzz is currently available for Android devices only.",
   ],
   [
-    "Where is my information stored?",
-    "Contacts, session history and recordings are stored on your phone. SMS and calls go through your carrier. You don’t need an account to use SOS.",
+    "Does Limbuzz track my location all the time?",
+    "No. Your location is collected during an active emergency when permission is granted and a location is available.",
   ],
   [
-    "How do I install the app?",
-    "Download the APK, open it on your Android phone and follow the prompts. Android may ask you to allow installs from your browser; turn that permission off afterward. Keep security checks on and stop if you see a warning you don’t understand. It needs Android 7 or newer on a compatible phone. This is an early Android build; don’t rely on it in an emergency.",
+    "Where are your voice recordings stored?",
+    "Emergency audio recordings are stored on your phone and are not automatically shared with anyone.",
   ],
   [
-    "Does Limbuzz contact emergency services?",
-    "No. Limbuzz contacts people you choose. It cannot guarantee a message arrives, a call is answered or help comes. Contact local emergency services directly when needed.",
+    "Does Limbuzz replace emergency services?",
+    "No. Limbuzz helps you reach your trusted contacts. It does not replace emergency services or guarantee a response.",
+  ],
+  [
+    "How do I install Limbuzz?",
+    "Tap Download App, open the downloaded APK and follow the Android installation instructions.",
   ],
 ] as const;

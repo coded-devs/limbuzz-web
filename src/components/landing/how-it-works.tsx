@@ -1,4 +1,4 @@
-import { SOSWalkthrough } from "./sos-walkthrough";
+import { SOSSignal } from "./sos-signal";
 
 export function HowItWorks() {
   return (
@@ -8,7 +8,7 @@ export function HowItWorks() {
       aria-labelledby="how-title"
     >
       <div className="container">
-        <SOSWalkthrough />
+        <SOSSignal />
       </div>
     </section>
   );

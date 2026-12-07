@@ -23,3 +23,7 @@ artifacts/local-review/
 *.key
 key.properties
 credentials.json
+
+# Local Playwright browser captures and reports
+.playwright-cli/
+output/playwright/

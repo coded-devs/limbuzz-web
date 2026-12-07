@@ -4,6 +4,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { siteUrl, description } from "@/config/site";
 import "./globals.css";
+import "@/styles/sos-signal.css";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",

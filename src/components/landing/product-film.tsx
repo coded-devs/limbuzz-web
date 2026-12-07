@@ -9,8 +9,8 @@ export function ProductFilm() {
     >
       <div className="container">
         <div className="product-film-heading">
-          <h2 id="film-title">See how it works.</h2>
-          <p>Setup, SOS and session review.</p>
+          <h2 id="film-title">From setup to session review.</h2>
+          <p>A closer look at permissions, an SOS, and closing a session.</p>
         </div>
         <figure className="product-film">
           <video
@@ -20,7 +20,7 @@ export function ProductFilm() {
             width="1280"
             height="720"
             poster={productFilm.poster}
-            aria-label="LIMBUZZ product demonstration"
+            aria-label="Limbuzz product demonstration"
             aria-describedby="film-qualification"
           >
             <source src={productFilm.video} type="video/mp4" />
@@ -32,14 +32,6 @@ export function ProductFilm() {
             />
             Your browser does not support video.
           </video>
-          <figcaption id="film-qualification">
-            Product demonstration, not an Android screen recording. The actual
-            flow tries SMS before calling.
-          </figcaption>
-          <details className="media-transcript">
-            <summary>What the film shows</summary>
-            <p>{productFilm.transcript}</p>
-          </details>
         </figure>
       </div>
     </section>

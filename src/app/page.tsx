@@ -9,7 +9,7 @@ import { ProductFilm } from "@/components/landing/product-film";
 
 export const metadata: Metadata = {
   description:
-    "LIMBUZZ is a personal safety app that helps you alert the people you trust when you need help.",
+    "Limbuzz helps you reach the people you trust when you need help. Alert your emergency contacts, share your location and make emergency calls, even without mobile data.",
   alternates: canonical("/"),
 };
 export default function Home() {

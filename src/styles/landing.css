@@ -6,50 +6,44 @@
 .hero-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  row-gap: 36px;
+  row-gap: clamp(24px, 3vh, 32px);
   align-items: center;
-  padding-block: 60px 48px;
-}
-.hero-heading {
-  grid-column: 1 / -1;
-}
-.hero-heading .eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 28px;
-}
-.signal-mark {
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--blue);
-  box-shadow: 0 0 0 4px #2196f319;
+  padding-block: clamp(120px, 15vh, 168px);
+  text-align: center;
 }
 .hero h1 {
-  font-size: clamp(3.5rem, 7.2vw, 6.5rem);
+  width: 100%;
+  max-width: 21ch;
+  margin-inline: auto;
+  font-size: clamp(3.25rem, 6.2vw, 5.75rem);
   line-height: 1.04;
-  letter-spacing: -0.065em;
-}
-.hero-title-line {
-  display: block;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
 }
 .hero-title-accent {
   color: var(--ink-blue);
-  white-space: nowrap;
 }
 .hero-description {
-  max-width: 49ch;
+  width: 100%;
+  max-width: 65ch;
+  margin-inline: auto;
   font-size: 1rem;
   line-height: 1.8;
+  text-wrap: balance;
+}
+.hero-note {
+  margin-top: -12px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
 }
 .hero-actions {
   display: flex;
+  width: 100%;
   align-items: center;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 26px;
 }
 .hero-actions > .button:first-child {
   background: var(--ink-blue);
@@ -58,50 +52,10 @@
 .hero-actions > .button:first-child:hover {
   background: #075c9e;
 }
-.availability a {
-  text-underline-offset: 3px;
-}
 .hero-actions .button {
   gap: 16px;
   font-size: 0.8rem;
   padding-inline: 18px;
-}
-.availability {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 7px;
-  margin-top: 18px;
-  font-size: 0.7rem;
-  color: var(--muted);
-}
-.hero-footnote {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  border-top: 1px solid var(--border);
-  padding-block: 18px 22px;
-}
-.hero-footnote a {
-  display: inline-flex;
-  align-items: center;
-  gap: 26px;
-  min-height: 44px;
-  text-decoration: none;
-  font-size: 0.8rem;
-}
-.hero-footnote a:hover {
-  text-decoration: underline;
-}
-.hero-footnote p {
-  display: flex;
-  gap: 18px;
-  font-size: 0.75rem;
-  color: var(--navy);
-}
-.hero-footnote p span {
-  color: var(--muted);
 }
 .how-section {
   padding-block: 80px;
@@ -556,6 +510,9 @@
   gap: 40px 80px;
   align-items: start;
 }
+.community-copy {
+  align-self: center;
+}
 .community-copy h2 {
   font-size: clamp(2.3rem, 3.8vw, 3.6rem);
 }
@@ -598,13 +555,9 @@
   color: #355c77;
   font-size: 0.8rem;
 }
-.community-join {
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  border-top: 1px solid #b6cfdf;
-  padding-top: 22px;
+.community-copy .community-invitation,
+.community-copy > .button {
+  margin-top: 26px;
 }
 .faq-section {
   padding-block: 100px;
@@ -676,25 +629,16 @@
 }
 @media (max-width: 900px) {
   .hero-layout {
-    padding-block: 42px;
+    padding-block: clamp(88px, 11vh, 112px);
   }
   .hero h1 {
-    font-size: clamp(3rem, 7.2vw, 4.05rem);
+    font-size: clamp(2.75rem, 6.4vw, 3.75rem);
   }
   .hero-description {
     font-size: 0.95rem;
   }
   .hero-actions {
-    align-items: flex-start;
-    flex-direction: column;
-    margin-top: 22px;
-  }
-  .availability {
-    font-size: 0.7rem;
-  }
-  .hero-footnote p {
-    flex-direction: column;
-    gap: 0;
+    align-items: center;
   }
   .trust-section {
     padding-top: 72px;
@@ -737,16 +681,15 @@
   .hero-layout {
     display: flex;
     flex-direction: column;
-    align-items: stretch;
-    gap: 28px;
-    padding-block: 32px 26px;
-  }
-  .hero-heading .eyebrow {
-    margin-bottom: 24px;
+    align-items: center;
+    gap: 24px;
+    padding-block: 80px 88px;
   }
   .hero h1 {
-    font-size: clamp(2.25rem, 11.4vw, 4.6rem);
-    line-height: 1.06;
+    width: min(100%, 18ch);
+    min-width: 0;
+    font-size: clamp(1.85rem, 8.9vw, 3rem);
+    line-height: 1.1;
   }
   .hero-description {
     max-width: 44ch;
@@ -755,7 +698,6 @@
     flex-direction: row;
     align-items: center;
     gap: 10px;
-    margin-top: 22px;
   }
   .hero-actions .button {
     font-size: 0.8rem;
@@ -763,28 +705,14 @@
     padding: 12px 14px;
     gap: 9px;
   }
+  .hero-actions .mobile-download-arrow {
+    display: inline-flex;
+    margin-left: auto;
+  }
   .hero-actions .button-quiet {
-    border-color: transparent;
-    padding-inline: 0;
-    min-height: 44px;
-  }
-  .availability {
-    font-size: 0.7rem;
-    gap: 6px;
-    margin-top: 14px;
-  }
-  .hero-footnote {
-    padding-block: 14px 18px;
-    gap: 16px;
-  }
-  .hero-footnote a {
-    gap: 12px;
-    font-size: 0.75rem;
-    flex-shrink: 0;
-  }
-  .hero-footnote p {
-    font-size: 0.7rem;
-    max-width: 24ch;
+    border-color: var(--border);
+    padding-inline: 14px;
+    min-height: 50px;
   }
   .trust-section {
     padding-block: 56px;
@@ -827,12 +755,12 @@
     font-size: 0.95rem;
     margin-top: 20px;
   }
-  .community-join {
-    flex-direction: column;
-    align-items: start;
-    gap: 16px;
-    border-top: 0;
-    padding-top: 0;
+  .community-copy {
+    align-self: auto;
+  }
+  .community-copy .community-invitation,
+  .community-copy > .button {
+    margin-top: 22px;
   }
   .faq-section {
     padding-block: 64px;
@@ -857,14 +785,6 @@
     padding-right: 16px;
   }
 }
-@media (max-width: 370px) {
-  .hero-actions {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 4px;
-  }
-}
-
 @media (min-width: 651px) and (max-width: 900px) {
   .walkthrough {
     gap: 36px;
@@ -886,8 +806,8 @@
   }
   .walkthrough-steps {
     display: grid;
-    grid-template-columns: 1fr 1fr 1.2fr;
-    gap: 12px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
     max-width: none;
     margin-top: 28px;
   }
@@ -953,5 +873,16 @@
   .demo-safety {
     text-align: left;
     margin-top: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .hero-actions {
+    width: min(100%, 320px);
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-actions .button {
+    justify-content: space-between;
+    width: 100%;
   }
 }

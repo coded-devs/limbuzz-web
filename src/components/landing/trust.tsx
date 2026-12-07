@@ -20,7 +20,7 @@ export function Trust() {
             <div>
               <h3>Texts, then a call.</h3>
               <p>
-                LIMBUZZ tries to text your chosen contacts before calling your
+                Limbuzz tries to text your chosen contacts before calling your
                 main contact. Cellular service and carrier balance are required;
                 charges may apply.
               </p>

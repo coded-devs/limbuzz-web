@@ -17,33 +17,33 @@ const space = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: siteUrl ?? undefined,
   title: {
-    default: "LIMBUZZ — Getting help shouldn’t be complicated",
-    template: "%s | LIMBUZZ",
+    default: "Limbuzz — A faster way to reach out for help.",
+    template: "%s | Limbuzz",
   },
   description,
   robots: siteUrl
     ? { index: true, follow: true }
     : { index: false, follow: false },
   openGraph: {
-    title: "LIMBUZZ — Getting help shouldn’t be complicated",
+    title: "Limbuzz — A faster way to reach out for help.",
     description,
     type: "website",
     locale: "en_NG",
-    siteName: "LIMBUZZ",
+    siteName: "Limbuzz",
     images: siteUrl
       ? [
           {
             url: new URL("/opengraph-image.png", siteUrl).href,
             width: 1200,
             height: 630,
-            alt: "LIMBUZZ personal safety app",
+            alt: "Limbuzz personal safety app",
           },
         ]
       : [],
   },
   twitter: {
     card: "summary_large_image",
-    title: "LIMBUZZ",
+    title: "Limbuzz",
     description,
     images: siteUrl ? [new URL("/opengraph-image.png", siteUrl).href] : [],
   },

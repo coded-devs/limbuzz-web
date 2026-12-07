@@ -120,13 +120,10 @@ export function SOSWalkthrough() {
         </ol>
       </noscript>
       <div className="device-story">
-        <p className="demo-disclaimer" id="demo-disclaimer">
-          Interactive demonstration. Nothing is sent, called or recorded.
-        </p>
         <div className="demo-device">
           <div className="demo-panel">
             <div className="demo-topline" aria-hidden="true">
-              <span>LIMBUZZ</span>
+              <span>Limbuzz</span>
               <span>0{step + 1} / 03</span>
             </div>
             <div className="demo-intro">
@@ -237,7 +234,7 @@ export function SOSWalkthrough() {
                       <p>
                         <strong>Your location can follow.</strong>
                         If you allow location access and your phone can find
-                        your position, LIMBUZZ can send it in another text. The
+                        your position, Limbuzz can send it in another text. The
                         first alert doesn’t wait.
                       </p>
                     </div>

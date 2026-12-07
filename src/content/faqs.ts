@@ -1,7 +1,7 @@
 export const faqs = [
   [
     "What happens when I start SOS?",
-    "Hold SOS for three seconds. LIMBUZZ tries to text your chosen contacts, then call your main contact. Let go early and nothing starts.",
+    "Hold SOS for three seconds. Limbuzz tries to text your chosen contacts, then call your main contact. Let go early and nothing starts.",
   ],
   [
     "Do my contacts need the app?",
@@ -21,10 +21,10 @@ export const faqs = [
   ],
   [
     "How do I install the app?",
-    "Download the APK, open it on your Android phone and follow the prompts. Android may ask you to allow installs from your browser; turn that permission off afterward. Keep security checks on and stop if you see a warning you don’t understand. It needs Android 7 or newer on a compatible phone.",
+    "Download the APK, open it on your Android phone and follow the prompts. Android may ask you to allow installs from your browser; turn that permission off afterward. Keep security checks on and stop if you see a warning you don’t understand. It needs Android 7 or newer on a compatible phone. This is an early Android build; don’t rely on it in an emergency.",
   ],
   [
-    "Does LIMBUZZ contact emergency services?",
-    "No. LIMBUZZ contacts people you choose. It cannot guarantee a message arrives, a call is answered or help comes. Contact local emergency services directly when needed.",
+    "Does Limbuzz contact emergency services?",
+    "No. Limbuzz contacts people you choose. It cannot guarantee a message arrives, a call is answered or help comes. Contact local emergency services directly when needed.",
   ],
 ] as const;

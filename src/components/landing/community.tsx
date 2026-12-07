@@ -45,6 +45,7 @@ export function Community() {
             Join a community of people who care about personal safety and
             looking out for one another.
           </p>
+          <CommunityAction />
         </div>
         <figure className="invitation-media">
           <video
@@ -54,7 +55,7 @@ export function Community() {
             width="720"
             height="1280"
             poster={invitationMedia.poster}
-            aria-label="A community invitation from LIMBUZZ"
+            aria-label="A community invitation from Limbuzz"
           >
             <source src={invitationMedia.video} type="video/mp4" />
             <track
@@ -65,11 +66,8 @@ export function Community() {
             />
             Your browser does not support video.
           </video>
-          <figcaption>A message from LIMBUZZ.</figcaption>
+          <figcaption>A message from Limbuzz.</figcaption>
         </figure>
-        <div className="community-join">
-          <CommunityAction />
-        </div>
       </div>
     </section>
   );

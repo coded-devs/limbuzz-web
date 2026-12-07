@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { mvpBuild } from "@/config/mvp-build";
+import { DownloadAppTrigger } from "@/components/layout/download-app-trigger";
 
 export function Footer() {
   return (
@@ -10,11 +10,14 @@ export function Footer() {
           <div>
             <Link href="/" className="brand">
               <Image src="/brand/icon.png" alt="" width={38} height={38} />
-              <span>LIMBUZZ</span>
+              <span>Limbuzz</span>
             </Link>
           </div>
           <nav aria-label="Footer navigation">
-            <a href={mvpBuild.url}>Download App</a>
+            <DownloadAppTrigger
+              className="footer-download-link"
+              showAndroidMark={false}
+            />
             <Link href="/#how-it-works">How it works</Link>
             <Link href="/#privacy">Privacy &amp; data</Link>
             <Link href="/#community">Community</Link>
@@ -22,10 +25,18 @@ export function Footer() {
           </nav>
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} LIMBUZZ</span>
+          <span>© {new Date().getFullYear()} Limbuzz</span>
           <span>Contact local emergency services in an emergency.</span>
           <a href="#main">Back to top ↑</a>
         </div>
+        <p className="android-attribution">
+          The Android robot is reproduced or modified from work created and
+          shared by Google and used according to terms described in the{" "}
+          <a href="https://creativecommons.org/licenses/by/3.0/">
+            Creative Commons 3.0 Attribution License
+          </a>
+          .
+        </p>
       </div>
     </footer>
   );

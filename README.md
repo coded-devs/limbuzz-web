@@ -1,6 +1,14 @@
-# LIMBUZZ Web
+# Limbuzz Website
 
-The single-page website for LIMBUZZ, an Android personal-safety app. Product behavior and public claims are documented in [PRODUCT.md](PRODUCT.md).
+The single-page website for Limbuzz, an Android personal-safety app.
+
+## Approved hero messaging
+
+- **Heading:** A faster way to reach out for help.
+- **Subheading:** Limbuzz helps you reach the people you trust when you need help. Alert your emergency contacts, share your location and make emergency calls, even without mobile data.
+- **CTAs:** Download App · Join Community
+
+The early-build emergency-use notice and Android installation steps remain in the FAQ.
 
 ## Local setup
 

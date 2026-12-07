@@ -6,6 +6,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { internalApk } from "../src/config/internal-apk";
 import { mvpBuild } from "../src/config/mvp-build";
 import { Hero } from "../src/components/landing/hero";
+import { faqs } from "../src/content/faqs";
 const verified: Release = {
   verified: true,
   signing: "release",
@@ -27,9 +28,22 @@ test("the landing page links directly to the configured Android download", () =>
   const html = renderToStaticMarkup(createElement(Hero));
   assert.ok(html.includes(`href="${mvpBuild.url}"`));
   assert.match(html, /Download App/);
+  assert.match(html, /A faster way to reach out for <span[^>]*>help\.<\/span>/);
   assert.match(
     html,
-    /Early Android build\. Don’t rely on it in an emergency\./,
+    /Limbuzz helps you reach the people you trust when you need help\. Alert your emergency contacts, share your location and make emergency calls, even without mobile data\./,
+  );
+  assert.match(html, /Join Community/);
+  assert.doesNotMatch(
+    html,
+    /Personal safety for Android|Early Android build|See how it works|Cellular service is required|download-disclosure/,
+  );
+  assert.ok(
+    faqs.some(([, answer]) =>
+      answer.includes(
+        "This is an early Android build; don’t rely on it in an emergency.",
+      ),
+    ),
   );
   assert.doesNotMatch(
     html,

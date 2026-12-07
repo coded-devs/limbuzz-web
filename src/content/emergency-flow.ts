@@ -9,9 +9,9 @@ export const emergencyFlow = [
   {
     title: "SMS, then a call.",
     summary:
-      "LIMBUZZ tries to text your contacts, then calls your main contact.",
+      "Limbuzz tries to text your contacts, then calls your main contact.",
     description:
-      "LIMBUZZ tries to text your chosen contacts, then call your main contact. If you allow location access and your phone can find your position, a separate text can follow. The first alert doesn’t wait for location.",
+      "Limbuzz tries to text your chosen contacts, then call your main contact. If you allow location access and your phone can find your position, a separate text can follow. The first alert doesn’t wait for location.",
     label: "Contact",
   },
   {

@@ -5,7 +5,7 @@ const config: NextConfig = {
     return [
       { source: "/download", destination: "/#download", permanent: true },
       { source: "/releases", destination: "/#download", permanent: true },
-      { source: "/privacy", destination: "/#privacy", permanent: true },
+      { source: "/privacy", destination: "/#faq", permanent: true },
       { source: "/terms", destination: "/#faq", permanent: true },
       { source: "/support", destination: "/#faq", permanent: true },
     ];

@@ -50,14 +50,10 @@ function renderCommunityPage(url: string) {
   return result.stdout;
 }
 
-test("an unconfigured community keeps an honest, non-interactive invitation", () => {
+test("an empty community setting falls back to the current invitation", () => {
   const html = renderCommunity("");
-  assert.match(
-    html,
-    /<button[^>]*disabled=""[^>]*aria-describedby="community-availability"/,
-  );
-  assert.match(html, /Community invite not available yet/);
-  assert.doesNotMatch(html, /href=/);
+  assert.match(html, /href="https:\/\/tinyurl\.com\/Limbuzz"/);
+  assert.match(html, /Join Community/);
 });
 
 test("a configured community renders the verified invitation destination", () => {
@@ -68,7 +64,7 @@ test("a configured community renders the verified invitation destination", () =>
 });
 
 test("the community section includes its captioned portrait invitation video", () => {
-  const html = renderCommunityPage("");
+  const html = renderCommunityPage("https://tinyurl.com/Limbuzz");
   assert.match(html, /<video[^>]+controls=""[^>]+playsInline=""/);
   assert.match(html, /poster="\/videos\/founding-members\.jpg"/);
   assert.match(html, /src="\/videos\/founding-members\.mp4"/);

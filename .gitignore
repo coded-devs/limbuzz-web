@@ -24,6 +24,8 @@ artifacts/local-review/
 key.properties
 credentials.json
 
-# Local Playwright browser captures and reports
+# Temporary browser captures
 .playwright-cli/
 output/playwright/
+# Local build metadata
+tsconfig.tsbuildinfo

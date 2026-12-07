@@ -47,7 +47,7 @@ const features = [
 export function Features() {
   return (
     <section
-      id="privacy"
+      id="features"
       className="features-section"
       aria-labelledby="features-title"
     >

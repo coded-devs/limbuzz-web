@@ -12,7 +12,8 @@ export function FAQ() {
       <div className="container faq-layout">
         <div className="faq-intro">
           <h2 id="faq-title">
-            Frequently asked <span className="hero-title-accent">questions.</span>
+            Frequently asked{" "}
+            <span className="hero-title-accent">questions.</span>
           </h2>
         </div>
         <div className="faq-list">
@@ -22,7 +23,10 @@ export function FAQ() {
             const answerId = `faq-answer-${index}`;
 
             return (
-              <div className={`faq-item${isOpen ? " is-open" : ""}`} key={question}>
+              <div
+                className={`faq-item${isOpen ? " is-open" : ""}`}
+                key={question}
+              >
                 <h3 className="faq-item-heading">
                   <button
                     className="faq-question"

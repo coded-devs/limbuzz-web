@@ -395,11 +395,11 @@
   .header-inner {
     height: 68px;
     padding-inline: 18px;
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto;
   }
   .header-inner .brand {
-    grid-column: 2;
-    justify-self: center;
+    grid-column: 1;
+    justify-self: start;
     gap: 8px;
     font-size: 1.4rem;
   }
@@ -411,7 +411,7 @@
     display: none;
   }
   .menu-toggle {
-    grid-column: 3;
+    grid-column: 2;
     grid-row: 1;
     justify-self: end;
     display: inline-flex;
@@ -530,14 +530,14 @@
     width: calc(100% - 40px);
     height: 64px;
     padding-inline: 0;
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto;
   }
   .header-inner .brand {
-    grid-column: 2;
-    justify-self: center;
+    grid-column: 1;
+    justify-self: start;
   }
   .menu-toggle {
-    grid-column: 3;
+    grid-column: 2;
     width: 44px;
     min-width: 44px;
     height: 44px;

@@ -695,8 +695,9 @@
     max-width: 44ch;
   }
   .hero-actions {
-    flex-direction: row;
-    align-items: center;
+    width: min(100%, 420px);
+    flex-direction: column;
+    align-items: stretch;
     gap: 10px;
   }
   .hero-actions .button {
@@ -704,6 +705,8 @@
     min-height: 50px;
     padding: 12px 14px;
     gap: 9px;
+    justify-content: space-between;
+    width: 100%;
   }
   .hero-actions .mobile-download-arrow {
     display: inline-flex;
@@ -873,16 +876,5 @@
   .demo-safety {
     text-align: left;
     margin-top: 12px;
-  }
-}
-@media (max-width: 360px) {
-  .hero-actions {
-    width: min(100%, 320px);
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .hero-actions .button {
-    justify-content: space-between;
-    width: 100%;
   }
 }

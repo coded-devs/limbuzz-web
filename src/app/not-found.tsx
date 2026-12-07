@@ -4,7 +4,7 @@ export default function NotFound() {
     <div className="container document-page">
       <p className="eyebrow">404</p>
       <h1>This page isn’t here.</h1>
-      <p>Find your way back to LIMBUZZ.</p>
+      <p>Find your way back to Limbuzz.</p>
       <Link className="button" href="/">
         Back to home
       </Link>

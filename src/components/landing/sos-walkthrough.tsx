@@ -106,8 +106,8 @@ export function SOSWalkthrough() {
           ))}
         </ol>
         <p className="walkthrough-preparation">
-          First, choose your contacts, pick a primary contact and allow
-          permissions. Let your people know what an alert means.
+          Set up your contacts and permissions ahead of time. Tell them how to
+          respond.
         </p>
       </div>
       <noscript>
@@ -120,13 +120,10 @@ export function SOSWalkthrough() {
         </ol>
       </noscript>
       <div className="device-story">
-        <p className="demo-disclaimer" id="demo-disclaimer">
-          Interactive concept &middot; Not the app interface
-        </p>
         <div className="demo-device">
           <div className="demo-panel">
             <div className="demo-topline" aria-hidden="true">
-              <span>LIMBUZZ</span>
+              <span>Limbuzz</span>
               <span>0{step + 1} / 03</span>
             </div>
             <div className="demo-intro">
@@ -237,7 +234,7 @@ export function SOSWalkthrough() {
                       <p>
                         <strong>Your location can follow.</strong>
                         If you allow location access and your phone can find
-                        your position, LIMBUZZ can send it in another text. The
+                        your position, Limbuzz can send it in another text. The
                         first alert doesn’t wait.
                       </p>
                     </div>
@@ -245,12 +242,8 @@ export function SOSWalkthrough() {
                 ) : (
                   <div className="ending-demo">
                     <History size={64} strokeWidth={1} aria-hidden="true" />
-                    <h4>
-                      An ending.
-                      <br />
-                      And a record.
-                    </h4>
-                    <p>All-clear requested for alerted contacts.</p>
+                    <h4>Session closed.</h4>
+                    <p>Your phone asks to send an all-clear.</p>
                     <p>
                       Session history and permitted recordings stay on your
                       phone.

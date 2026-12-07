@@ -9,8 +9,8 @@ export function ProductFilm() {
     >
       <div className="container">
         <div className="product-film-heading">
-          <h2 id="film-title">A closer look.</h2>
-          <p>From choosing your people to reviewing an emergency session.</p>
+          <h2 id="film-title">From setup to session review.</h2>
+          <p>A closer look at permissions, an SOS, and closing a session.</p>
         </div>
         <figure className="product-film">
           <video
@@ -20,7 +20,7 @@ export function ProductFilm() {
             width="1280"
             height="720"
             poster={productFilm.poster}
-            aria-label="LIMBUZZ product demonstration film"
+            aria-label="Limbuzz product demonstration"
             aria-describedby="film-qualification"
           >
             <source src={productFilm.video} type="video/mp4" />
@@ -30,17 +30,8 @@ export function ProductFilm() {
               srcLang="en"
               label="English visual guide"
             />
-            Your browser does not support video. Read the visual guide below.
+            Your browser does not support video.
           </video>
-          <figcaption id="film-qualification">
-            Product demonstration. SMS is attempted before the call. Location
-            needs permission and a usable fix; texts and calls need cellular
-            service. Shown outcomes aren’t guaranteed.
-          </figcaption>
-          <details className="media-transcript">
-            <summary>Read the film’s visual guide</summary>
-            <p>{productFilm.transcript}</p>
-          </details>
         </figure>
       </div>
     </section>

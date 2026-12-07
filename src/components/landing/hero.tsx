@@ -1,70 +1,39 @@
-import Link from "next/link";
-import { ArrowDown, ArrowUpRight, Smartphone } from "lucide-react";
-import { testerFormUrl } from "@/content/testing";
-import { isPublicRelease, release } from "@/config/release";
-import { ConnectionGraphic } from "./connection-graphic";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { communityUrl } from "@/config/site";
+import { DownloadAppTrigger } from "@/components/layout/download-app-trigger";
 
 export function Hero() {
-  const available = isPublicRelease(release);
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="container hero-layout">
-        <div className="hero-heading">
-          <p className="eyebrow">
-            <span className="signal-mark" /> Personal safety for Android
-          </p>
-          <h1 id="hero-title">
-            <span className="hero-title-line">Getting help</span>
-            <span className="hero-title-line">
-              shouldn’t be{" "}
-              <span className="hero-title-accent">complicated.</span>
-            </span>
-          </h1>
-        </div>
-        <div className="hero-copy">
-          <p className="hero-description">
-            Hold SOS for three seconds. LIMBUZZ helps your Android phone text
-            your trusted contacts, then call your primary contact.
-          </p>
-          <div className="hero-actions">
-            {available ? (
-              <Link href="/download" className="button">
-                Get LIMBUZZ for Android
-                <ArrowUpRight size={19} aria-hidden="true" />
-              </Link>
-            ) : (
-              <Link href="/download" className="button">
-                Try the Android MVP
-                <ArrowUpRight size={19} aria-hidden="true" />
-              </Link>
-            )}
-            <a className="button button-quiet" href={testerFormUrl}>
-              Become a tester
+        <h1 id="hero-title">
+          A faster way to reach out for{" "}
+          <span className="hero-title-accent">help.</span>
+        </h1>
+        <p className="hero-description">
+          Alert your emergency contacts, share your location and make emergency
+          calls, even without mobile data.
+        </p>
+        <div className="hero-actions" id="download">
+          <DownloadAppTrigger className="button" mobileArrow />
+          {communityUrl ? (
+            <a
+              className="button button-quiet"
+              href={communityUrl.href}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Join Community
               <ArrowUpRight size={18} aria-hidden="true" />
             </a>
-          </div>
-          <p className="availability">
-            <Smartphone size={14} aria-hidden="true" /> Android MVP{" "}
-            <span aria-hidden="true">·</span>{" "}
-            {available ? (
-              "Public release available"
-            ) : (
-              <Link href="/download">Test build available</Link>
-            )}
-          </p>
+          ) : (
+            <a className="button button-quiet" href="#community">
+              Join Community
+              <ArrowDown size={18} aria-hidden="true" />
+            </a>
+          )}
         </div>
-        <figure className="hero-connection">
-          <ConnectionGraphic />
-        </figure>
-      </div>
-      <div className="container hero-footnote">
-        <a href="#privacy">
-          Made for real life <ArrowDown size={16} aria-hidden="true" />
-        </a>
-        <p>
-          SMS without mobile data.
-          <span>Cellular service and permissions still required.</span>
-        </p>
+        <p className="hero-note">Reach the right people you need.</p>
       </div>
     </section>
   );

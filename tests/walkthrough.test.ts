@@ -128,7 +128,7 @@ function pointer() {
   return { button: 0, pointerId: 1, currentTarget: { setPointerCapture() {} } };
 }
 
-test("early release cancels the illustrated hold without advancing", () => {
+test("early release cancels the simulated hold without advancing", () => {
   const demo = harness();
   const button = demo.hold();
   demo.call(button, "onPointerDown", pointer());

@@ -1,25 +1,24 @@
 export const emergencyFlow = [
   {
-    title: "One deliberate hold.",
-    summary: "Three seconds to start. Let go early and nothing starts.",
+    title: "Hold SOS.",
+    summary: "Hold for three seconds. Release sooner and nothing starts.",
     description:
-      "Hold SOS for three seconds to begin an emergency session. Let go early and nothing starts.",
-    label: "Activate",
+      "Hold SOS for three seconds. Release sooner and nothing starts.",
+    label: "Hold",
   },
   {
-    title: "Text first. Then call.",
+    title: "SMS, then a call.",
     summary:
-      "LIMBUZZ sends the alert, then makes the call. Getting through isn’t guaranteed.",
+      "Limbuzz tries to text your contacts, then calls your main contact.",
     description:
-      "LIMBUZZ uses your phone to send an emergency text to your chosen contacts, then call your main emergency contact. Messages may not arrive and calls may go unanswered. If you allow location access and your phone can find your position, LIMBUZZ can send it in another text. The first alert doesn’t wait for your location.",
-    label: "Reach out",
+      "Limbuzz tries to text your chosen contacts, then call your main contact. If you allow location access and your phone can find your position, a separate text can follow. The first alert doesn’t wait for location.",
+    label: "Contact",
   },
   {
-    title: "Close the loop.",
-    summary:
-      "End the session when you choose. An all-clear is not proof of safety.",
+    title: "End the session.",
+    summary: "Your phone asks contacts to send an all-clear.",
     description:
-      "Ending asks your phone to send an all-clear to alerted contacts. Session history and available recordings are kept on your phone.",
-    label: "End & review",
+      "Ending asks your phone to send an all-clear to contacts it tried to reach. The message may not arrive. Session history and available recordings stay on your phone.",
+    label: "Finish",
   },
 ] as const;

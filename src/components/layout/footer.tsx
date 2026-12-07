@@ -23,7 +23,7 @@ export function Footer() {
             <h2 className="footer-heading">Explore</h2>
             <nav aria-label="Explore">
               <Link href="/#how-it-works">How it works</Link>
-              <Link href="/#privacy">Features</Link>
+              <Link href="/#features">Features</Link>
               <Link href="/#faq">FAQ</Link>
               <DownloadAppTrigger
                 className="footer-download-link"
@@ -36,11 +36,7 @@ export function Footer() {
             <h2 className="footer-heading">Connect</h2>
             <nav aria-label="Connect">
               {communityUrl && (
-                <a
-                  href={communityUrl.href}
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <a href={communityUrl.href} target="_blank" rel="noreferrer">
                   Join Community
                 </a>
               )}
@@ -52,7 +48,7 @@ export function Footer() {
           <span>
             © {new Date().getFullYear()} Limbuzz Technologies and Innovations
           </span>
-          <Link className="footer-privacy-link" href="/#privacy">
+          <Link className="footer-privacy-link" href="/privacy">
             Privacy Policy
           </Link>
         </div>

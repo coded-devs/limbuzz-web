@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { DownloadAppTrigger } from "@/components/layout/download-app-trigger";
 const links = [
   ["How it works", "/#how-it-works"],
-  ["Features", "/#privacy"],
+  ["Features", "/#features"],
   ["FAQ", "/#faq"],
 ] as const;
 export function Header() {

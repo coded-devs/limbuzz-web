@@ -1,7 +1,6 @@
 :root {
   --navy: #061a33;
   --deep: #0b2747;
-  --blue: #2196f3;
   --cyan: #38bdf8;
   --canvas: #f8fafc;
   --paper: #ffffff;
@@ -10,7 +9,6 @@
   --border: #d3e0e9;
   --on-dark: #a9c4da;
   --ink-blue: #0870b7;
-  --red: #ff3b4d;
 }
 * {
   box-sizing: border-box;

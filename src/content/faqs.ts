@@ -28,6 +28,10 @@ export const faqs = [
     "No. Limbuzz helps you reach your trusted contacts. It does not replace emergency services or guarantee a response.",
   ],
   [
+    "Is Limbuzz ready for emergency use?",
+    "This is an early Android build; don’t rely on it in an emergency. Contact local emergency services in an emergency.",
+  ],
+  [
     "How do I install Limbuzz?",
     "Tap Download App, open the downloaded APK and follow the Android installation instructions.",
   ],

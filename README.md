@@ -22,6 +22,7 @@ Set `SITE_URL` to the canonical HTTPS origin and `COMMUNITY_URL` to the communit
 ## Production
 
 ```sh
+
 pnpm build
 pnpm start
 ```
